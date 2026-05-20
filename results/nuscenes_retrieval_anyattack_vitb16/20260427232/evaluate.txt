@@ -1,0 +1,1 @@
+{"txt_r1": 0.06, "txt_r5": 0.62, "txt_r10": 0.88, "txt_r_mean": 0.52, "img_r1": 0.2, "img_r5": 0.56, "img_r10": 0.92, "img_r_mean": 0.56, "r_mean": 0.54, "agg_metrics": 0.52}

@@ -1,0 +1,3234 @@
+[
+  {
+    "image": "00000.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00001.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00002.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00003.png",
+    "caption": [
+      "a street with cars parked on both sides of it"
+    ],
+    "sentence": "a street with cars parked on both sides of it",
+    "label": "entailment"
+  },
+  {
+    "image": "00004.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00005.png",
+    "caption": [
+      "a busy street at night with cars and people"
+    ],
+    "sentence": "a busy street at night with cars and people",
+    "label": "entailment"
+  },
+  {
+    "image": "00006.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00007.png",
+    "caption": [
+      "a street at night with cars and a bus"
+    ],
+    "sentence": "a street at night with cars and a bus",
+    "label": "entailment"
+  },
+  {
+    "image": "00008.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00009.png",
+    "caption": [
+      "a street with a street light and a building"
+    ],
+    "sentence": "a street with a street light and a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00010.png",
+    "caption": [
+      "people crossing the street at a crosswalk"
+    ],
+    "sentence": "people crossing the street at a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00011.png",
+    "caption": [
+      "a street with a crosswalk and a crosswalk light"
+    ],
+    "sentence": "a street with a crosswalk and a crosswalk light",
+    "label": "entailment"
+  },
+  {
+    "image": "00012.png",
+    "caption": [
+      "a bus is driving down a street next to a building"
+    ],
+    "sentence": "a bus is driving down a street next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00013.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00014.png",
+    "caption": [
+      "a car is driving down a street at night"
+    ],
+    "sentence": "a car is driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00015.png",
+    "caption": [
+      "a woman crossing the street at night"
+    ],
+    "sentence": "a woman crossing the street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00016.png",
+    "caption": [
+      "a street with construction equipment and a van"
+    ],
+    "sentence": "a street with construction equipment and a van",
+    "label": "entailment"
+  },
+  {
+    "image": "00017.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00018.png",
+    "caption": [
+      "a man and a woman walking their dog at an intersection"
+    ],
+    "sentence": "a man and a woman walking their dog at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00019.png",
+    "caption": [
+      "a car is driving down a street with a crosswalk"
+    ],
+    "sentence": "a car is driving down a street with a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00020.png",
+    "caption": [
+      "a street with cars parked on both sides of it"
+    ],
+    "sentence": "a street with cars parked on both sides of it",
+    "label": "entailment"
+  },
+  {
+    "image": "00021.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00022.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00023.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00024.png",
+    "caption": [
+      "a street with a yellow line on it"
+    ],
+    "sentence": "a street with a yellow line on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00025.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00026.png",
+    "caption": [
+      "a street with a white line on the side"
+    ],
+    "sentence": "a street with a white line on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00027.png",
+    "caption": [
+      "a street with construction equipment and people walking around"
+    ],
+    "sentence": "a street with construction equipment and people walking around",
+    "label": "entailment"
+  },
+  {
+    "image": "00028.png",
+    "caption": [
+      "a van is driving down a street with orange cones"
+    ],
+    "sentence": "a van is driving down a street with orange cones",
+    "label": "entailment"
+  },
+  {
+    "image": "00029.png",
+    "caption": [
+      "a street with cars and trees on both sides"
+    ],
+    "sentence": "a street with cars and trees on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00030.png",
+    "caption": [
+      "a street with a ghostly image of a person on it"
+    ],
+    "sentence": "a street with a ghostly image of a person on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00031.png",
+    "caption": [
+      "people crossing the street in a city"
+    ],
+    "sentence": "people crossing the street in a city",
+    "label": "entailment"
+  },
+  {
+    "image": "00032.png",
+    "caption": [
+      "a car driving down a dark street at night"
+    ],
+    "sentence": "a car driving down a dark street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00033.png",
+    "caption": [
+      "a street with parked cars and a yellow line"
+    ],
+    "sentence": "a street with parked cars and a yellow line",
+    "label": "entailment"
+  },
+  {
+    "image": "00034.png",
+    "caption": [
+      "a street with a construction site and a van"
+    ],
+    "sentence": "a street with a construction site and a van",
+    "label": "entailment"
+  },
+  {
+    "image": "00035.png",
+    "caption": [
+      "a car driving down a street with a sign on the side"
+    ],
+    "sentence": "a car driving down a street with a sign on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00036.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00037.png",
+    "caption": [
+      "a truck is driving down the street"
+    ],
+    "sentence": "a truck is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00038.png",
+    "caption": [
+      "a truck is driving down the street"
+    ],
+    "sentence": "a truck is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00039.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00040.png",
+    "caption": [
+      "a white van is driving down a street"
+    ],
+    "sentence": "a white van is driving down a street",
+    "label": "entailment"
+  },
+  {
+    "image": "00041.png",
+    "caption": [
+      "a street with cars parked on both sides of the street"
+    ],
+    "sentence": "a street with cars parked on both sides of the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00042.png",
+    "caption": [
+      "a street with a motorcycle on it at night"
+    ],
+    "sentence": "a street with a motorcycle on it at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00043.png",
+    "caption": [
+      "a car is driving down a street with a building in the background"
+    ],
+    "sentence": "a car is driving down a street with a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00044.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00045.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00046.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00047.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00048.png",
+    "caption": [
+      "a street with a crosswalk and a crosswalk light"
+    ],
+    "sentence": "a street with a crosswalk and a crosswalk light",
+    "label": "entailment"
+  },
+  {
+    "image": "00049.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00050.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00051.png",
+    "caption": [
+      "a street with cars driving down it and a building in the background"
+    ],
+    "sentence": "a street with cars driving down it and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00052.png",
+    "caption": [
+      "a street at night with cars and lights"
+    ],
+    "sentence": "a street at night with cars and lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00053.png",
+    "caption": [
+      "a street with cars parked on it"
+    ],
+    "sentence": "a street with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00054.png",
+    "caption": [
+      "a car is stopped at an intersection with a traffic light"
+    ],
+    "sentence": "a car is stopped at an intersection with a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00055.png",
+    "caption": [
+      "a street with a yellow line on it"
+    ],
+    "sentence": "a street with a yellow line on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00056.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00057.png",
+    "caption": [
+      "a street with a motorcycle on it at night"
+    ],
+    "sentence": "a street with a motorcycle on it at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00058.png",
+    "caption": [
+      "a woman is crossing the street with a child"
+    ],
+    "sentence": "a woman is crossing the street with a child",
+    "label": "entailment"
+  },
+  {
+    "image": "00059.png",
+    "caption": [
+      "a group of people standing in front of a bus stop"
+    ],
+    "sentence": "a group of people standing in front of a bus stop",
+    "label": "entailment"
+  },
+  {
+    "image": "00060.png",
+    "caption": [
+      "a busy street at night"
+    ],
+    "sentence": "a busy street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00061.png",
+    "caption": [
+      "a bus and a truck are crossing an intersection"
+    ],
+    "sentence": "a bus and a truck are crossing an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00062.png",
+    "caption": [
+      "a street at night with a bus and a car"
+    ],
+    "sentence": "a street at night with a bus and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00063.png",
+    "caption": [
+      "a parking lot with cars parked in it"
+    ],
+    "sentence": "a parking lot with cars parked in it",
+    "label": "entailment"
+  },
+  {
+    "image": "00064.png",
+    "caption": [
+      "a street with trees and a car driving down it"
+    ],
+    "sentence": "a street with trees and a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00065.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00066.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00067.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00068.png",
+    "caption": [
+      "a bus driving down a street with a construction worker on a ladder"
+    ],
+    "sentence": "a bus driving down a street with a construction worker on a ladder",
+    "label": "entailment"
+  },
+  {
+    "image": "00069.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00070.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00071.png",
+    "caption": [
+      "a street with cars and a traffic light"
+    ],
+    "sentence": "a street with cars and a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00072.png",
+    "caption": [
+      "a street with a lot of cars and a building"
+    ],
+    "sentence": "a street with a lot of cars and a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00073.png",
+    "caption": [
+      "a car is driving down a street with a building in the background"
+    ],
+    "sentence": "a car is driving down a street with a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00074.png",
+    "caption": [
+      "a street with cars and buildings in the background"
+    ],
+    "sentence": "a street with cars and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00075.png",
+    "caption": [
+      "a street with a bike on it and a building in the background"
+    ],
+    "sentence": "a street with a bike on it and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00076.png",
+    "caption": [
+      "a street with a bus and a car on it"
+    ],
+    "sentence": "a street with a bus and a car on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00077.png",
+    "caption": [
+      "a bus is driving down the street"
+    ],
+    "sentence": "a bus is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00078.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00079.png",
+    "caption": [
+      "a bus is parked on the side of the road"
+    ],
+    "sentence": "a bus is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00080.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00081.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00082.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00083.png",
+    "caption": [
+      "a street with a few cars and people walking on it"
+    ],
+    "sentence": "a street with a few cars and people walking on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00084.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00085.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00086.png",
+    "caption": [
+      "a street with a bus and a car"
+    ],
+    "sentence": "a street with a bus and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00087.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00088.png",
+    "caption": [
+      "a street with a traffic light and a building"
+    ],
+    "sentence": "a street with a traffic light and a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00089.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00090.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00091.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00092.png",
+    "caption": [
+      "a white van is driving down the street"
+    ],
+    "sentence": "a white van is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00093.png",
+    "caption": [
+      "a street with cones and a building in the background"
+    ],
+    "sentence": "a street with cones and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00094.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00095.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00096.png",
+    "caption": [
+      "a street with cars and a bridge at night"
+    ],
+    "sentence": "a street with cars and a bridge at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00097.png",
+    "caption": [
+      "a street with cars and buildings in the background"
+    ],
+    "sentence": "a street with cars and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00098.png",
+    "caption": [
+      "a street with construction equipment and a van"
+    ],
+    "sentence": "a street with construction equipment and a van",
+    "label": "entailment"
+  },
+  {
+    "image": "00099.png",
+    "caption": [
+      "a blue car is driving down a street with a sign"
+    ],
+    "sentence": "a blue car is driving down a street with a sign",
+    "label": "entailment"
+  },
+  {
+    "image": "00100.png",
+    "caption": [
+      "a man and a woman are crossing the street at an intersection"
+    ],
+    "sentence": "a man and a woman are crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00101.png",
+    "caption": [
+      "a person crossing the street at night"
+    ],
+    "sentence": "a person crossing the street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00102.png",
+    "caption": [
+      "people crossing the street in a city"
+    ],
+    "sentence": "people crossing the street in a city",
+    "label": "entailment"
+  },
+  {
+    "image": "00103.png",
+    "caption": [
+      "a street with cars and traffic lights"
+    ],
+    "sentence": "a street with cars and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00104.png",
+    "caption": [
+      "a street with parked cars and trucks on it"
+    ],
+    "sentence": "a street with parked cars and trucks on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00105.png",
+    "caption": [
+      "a street at night with cars and street lights"
+    ],
+    "sentence": "a street at night with cars and street lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00106.png",
+    "caption": [
+      "a street with cars and a bus on it"
+    ],
+    "sentence": "a street with cars and a bus on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00107.png",
+    "caption": [
+      "a bus is driving down a street with cones"
+    ],
+    "sentence": "a bus is driving down a street with cones",
+    "label": "entailment"
+  },
+  {
+    "image": "00108.png",
+    "caption": [
+      "a man is walking his dog on a city street"
+    ],
+    "sentence": "a man is walking his dog on a city street",
+    "label": "entailment"
+  },
+  {
+    "image": "00109.png",
+    "caption": [
+      "a street with a street light and a car driving down it"
+    ],
+    "sentence": "a street with a street light and a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00110.png",
+    "caption": [
+      "a street with a lot of cars and a bridge"
+    ],
+    "sentence": "a street with a lot of cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00111.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00112.png",
+    "caption": [
+      "a street with a road sign and trees"
+    ],
+    "sentence": "a street with a road sign and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00113.png",
+    "caption": [
+      "a group of cars parked on the side of the road"
+    ],
+    "sentence": "a group of cars parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00114.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00115.png",
+    "caption": [
+      "a long empty road with trees and bushes on either side"
+    ],
+    "sentence": "a long empty road with trees and bushes on either side",
+    "label": "entailment"
+  },
+  {
+    "image": "00116.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00117.png",
+    "caption": [
+      "a street with parked cars and trees"
+    ],
+    "sentence": "a street with parked cars and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00118.png",
+    "caption": [
+      "a street with parked cars and a truck"
+    ],
+    "sentence": "a street with parked cars and a truck",
+    "label": "entailment"
+  },
+  {
+    "image": "00119.png",
+    "caption": [
+      "a bus and a car are driving down a street"
+    ],
+    "sentence": "a bus and a car are driving down a street",
+    "label": "entailment"
+  },
+  {
+    "image": "00120.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00121.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00122.png",
+    "caption": [
+      "a car parked on the side of the road near a building"
+    ],
+    "sentence": "a car parked on the side of the road near a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00123.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00124.png",
+    "caption": [
+      "a street at night with cars and a street light"
+    ],
+    "sentence": "a street at night with cars and a street light",
+    "label": "entailment"
+  },
+  {
+    "image": "00125.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00126.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00127.png",
+    "caption": [
+      "people crossing the street at a crosswalk"
+    ],
+    "sentence": "people crossing the street at a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00128.png",
+    "caption": [
+      "a bus and a truck are crossing a street"
+    ],
+    "sentence": "a bus and a truck are crossing a street",
+    "label": "entailment"
+  },
+  {
+    "image": "00129.png",
+    "caption": [
+      "a street with a lot of cars and trucks"
+    ],
+    "sentence": "a street with a lot of cars and trucks",
+    "label": "entailment"
+  },
+  {
+    "image": "00130.png",
+    "caption": [
+      "a jeep is parked on the side of the road"
+    ],
+    "sentence": "a jeep is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00131.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00132.png",
+    "caption": [
+      "a car is parked in the middle of the road"
+    ],
+    "sentence": "a car is parked in the middle of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00133.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00134.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00135.png",
+    "caption": [
+      "a van is driving down a street next to a road"
+    ],
+    "sentence": "a van is driving down a street next to a road",
+    "label": "entailment"
+  },
+  {
+    "image": "00136.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00137.png",
+    "caption": [
+      "a group of people standing at a bus stop"
+    ],
+    "sentence": "a group of people standing at a bus stop",
+    "label": "entailment"
+  },
+  {
+    "image": "00138.png",
+    "caption": [
+      "a street with a street light and a car driving down the street"
+    ],
+    "sentence": "a street with a street light and a car driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00139.png",
+    "caption": [
+      "a car is driving down a street with a building in the background"
+    ],
+    "sentence": "a car is driving down a street with a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00140.png",
+    "caption": [
+      "a street with cars and buildings"
+    ],
+    "sentence": "a street with cars and buildings",
+    "label": "entailment"
+  },
+  {
+    "image": "00141.png",
+    "caption": [
+      "a street with cars parked on both sides of the street"
+    ],
+    "sentence": "a street with cars parked on both sides of the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00142.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00143.png",
+    "caption": [
+      "a street with a traffic light and a car driving down it"
+    ],
+    "sentence": "a street with a traffic light and a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00144.png",
+    "caption": [
+      "a red van and a truck are driving down the street"
+    ],
+    "sentence": "a red van and a truck are driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00145.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00146.png",
+    "caption": [
+      "a street at night with cars driving on it"
+    ],
+    "sentence": "a street at night with cars driving on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00147.png",
+    "caption": [
+      "a street with cars and trees on it"
+    ],
+    "sentence": "a street with cars and trees on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00148.png",
+    "caption": [
+      "a car driving down a dark street at night"
+    ],
+    "sentence": "a car driving down a dark street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00149.png",
+    "caption": [
+      "a red truck with a coca cola sign on it"
+    ],
+    "sentence": "a red truck with a coca cola sign on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00150.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00151.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00152.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00153.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00154.png",
+    "caption": [
+      "a truck is driving down a street with construction cones"
+    ],
+    "sentence": "a truck is driving down a street with construction cones",
+    "label": "entailment"
+  },
+  {
+    "image": "00155.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00156.png",
+    "caption": [
+      "a truck driving down a street with construction equipment"
+    ],
+    "sentence": "a truck driving down a street with construction equipment",
+    "label": "entailment"
+  },
+  {
+    "image": "00157.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00158.png",
+    "caption": [
+      "a street with a truck and a car on it"
+    ],
+    "sentence": "a street with a truck and a car on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00159.png",
+    "caption": [
+      "a street with trees and cars on it"
+    ],
+    "sentence": "a street with trees and cars on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00160.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00161.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00162.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00163.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00164.png",
+    "caption": [
+      "a street with cars parked on it"
+    ],
+    "sentence": "a street with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00165.png",
+    "caption": [
+      "a view of cars parked on the side of the road"
+    ],
+    "sentence": "a view of cars parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00166.png",
+    "caption": [
+      "a bus is driving down a street with traffic cones"
+    ],
+    "sentence": "a bus is driving down a street with traffic cones",
+    "label": "entailment"
+  },
+  {
+    "image": "00167.png",
+    "caption": [
+      "a street with a truck and a man standing on the side"
+    ],
+    "sentence": "a street with a truck and a man standing on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00168.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00169.png",
+    "caption": [
+      "a car driving on a street at night"
+    ],
+    "sentence": "a car driving on a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00170.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00171.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00172.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00173.png",
+    "caption": [
+      "a street with parked cars and trees on both sides"
+    ],
+    "sentence": "a street with parked cars and trees on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00174.png",
+    "caption": [
+      "a car driving down a street at night with a blue light"
+    ],
+    "sentence": "a car driving down a street at night with a blue light",
+    "label": "entailment"
+  },
+  {
+    "image": "00175.png",
+    "caption": [
+      "a car parked on the side of the road near a building"
+    ],
+    "sentence": "a car parked on the side of the road near a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00176.png",
+    "caption": [
+      "a street with cars and a traffic light"
+    ],
+    "sentence": "a street with cars and a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00177.png",
+    "caption": [
+      "a car is driving down a street with a crosswalk"
+    ],
+    "sentence": "a car is driving down a street with a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00178.png",
+    "caption": [
+      "a street at night with cars and lights"
+    ],
+    "sentence": "a street at night with cars and lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00179.png",
+    "caption": [
+      "a bus driving down a street next to a building"
+    ],
+    "sentence": "a bus driving down a street next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00180.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00181.png",
+    "caption": [
+      "a bus stop with people standing around it"
+    ],
+    "sentence": "a bus stop with people standing around it",
+    "label": "entailment"
+  },
+  {
+    "image": "00182.png",
+    "caption": [
+      "a street with a street light and a crosswalk"
+    ],
+    "sentence": "a street with a street light and a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00183.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00184.png",
+    "caption": [
+      "a street with a truck and a car"
+    ],
+    "sentence": "a street with a truck and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00185.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00186.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00187.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00188.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00189.png",
+    "caption": [
+      "a car is driving down a street with cones"
+    ],
+    "sentence": "a car is driving down a street with cones",
+    "label": "entailment"
+  },
+  {
+    "image": "00190.png",
+    "caption": [
+      "a bus driving down a street with construction equipment"
+    ],
+    "sentence": "a bus driving down a street with construction equipment",
+    "label": "entailment"
+  },
+  {
+    "image": "00191.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00192.png",
+    "caption": [
+      "a street with a bus and a truck on it"
+    ],
+    "sentence": "a street with a bus and a truck on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00193.png",
+    "caption": [
+      "a street with a street light and a car"
+    ],
+    "sentence": "a street with a street light and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00194.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00195.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00196.png",
+    "caption": [
+      "a street with cars and a bridge at night"
+    ],
+    "sentence": "a street with cars and a bridge at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00197.png",
+    "caption": [
+      "a street with parked cars and a building in the background"
+    ],
+    "sentence": "a street with parked cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00198.png",
+    "caption": [
+      "a row of parked cars on a street"
+    ],
+    "sentence": "a row of parked cars on a street",
+    "label": "entailment"
+  },
+  {
+    "image": "00199.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00200.png",
+    "caption": [
+      "a street with cars parked on it"
+    ],
+    "sentence": "a street with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00201.png",
+    "caption": [
+      "a white car is driving down a street"
+    ],
+    "sentence": "a white car is driving down a street",
+    "label": "entailment"
+  },
+  {
+    "image": "00202.png",
+    "caption": [
+      "a street with a street light and a car"
+    ],
+    "sentence": "a street with a street light and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00203.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00204.png",
+    "caption": [
+      "a car is driving down a street with a crosswalk"
+    ],
+    "sentence": "a car is driving down a street with a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00205.png",
+    "caption": [
+      "a street with a construction cone and a building"
+    ],
+    "sentence": "a street with a construction cone and a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00206.png",
+    "caption": [
+      "a street with a traffic light and a car driving down it"
+    ],
+    "sentence": "a street with a traffic light and a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00207.png",
+    "caption": [
+      "parking spaces at the carpark of the jalan klang police station"
+    ],
+    "sentence": "parking spaces at the carpark of the jalan klang police station",
+    "label": "entailment"
+  },
+  {
+    "image": "00208.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00209.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00210.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00211.png",
+    "caption": [
+      "a street with traffic lights and a crosswalk"
+    ],
+    "sentence": "a street with traffic lights and a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00212.png",
+    "caption": [
+      "people crossing the street at a crosswalk"
+    ],
+    "sentence": "people crossing the street at a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00213.png",
+    "caption": [
+      "a man is walking down the street near a building"
+    ],
+    "sentence": "a man is walking down the street near a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00214.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00215.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00216.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00217.png",
+    "caption": [
+      "a street with cars parked on both sides of the street"
+    ],
+    "sentence": "a street with cars parked on both sides of the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00218.png",
+    "caption": [
+      "a street with people crossing the street"
+    ],
+    "sentence": "a street with people crossing the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00219.png",
+    "caption": [
+      "a street at night with cars driving down it"
+    ],
+    "sentence": "a street at night with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00220.png",
+    "caption": [
+      "a street with cars and trees on both sides"
+    ],
+    "sentence": "a street with cars and trees on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00221.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00222.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00223.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00224.png",
+    "caption": [
+      "people crossing the street at a crosswalk"
+    ],
+    "sentence": "people crossing the street at a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00225.png",
+    "caption": [
+      "a parking lot with cars parked on the side"
+    ],
+    "sentence": "a parking lot with cars parked on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00226.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00227.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00228.png",
+    "caption": [
+      "a blue car is driving down the street"
+    ],
+    "sentence": "a blue car is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00229.png",
+    "caption": [
+      "a street with a bus and a truck on it"
+    ],
+    "sentence": "a street with a bus and a truck on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00230.png",
+    "caption": [
+      "a view of a road with cars parked on it"
+    ],
+    "sentence": "a view of a road with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00231.png",
+    "caption": [
+      "a bus driving down a street next to a building"
+    ],
+    "sentence": "a bus driving down a street next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00232.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00233.png",
+    "caption": [
+      "a dark road at night"
+    ],
+    "sentence": "a dark road at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00234.png",
+    "caption": [
+      "a street view of a road with a tree and a building"
+    ],
+    "sentence": "a street view of a road with a tree and a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00235.png",
+    "caption": [
+      "a street with a traffic light and a car"
+    ],
+    "sentence": "a street with a traffic light and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00236.png",
+    "caption": [
+      "parking lots at the hougang park"
+    ],
+    "sentence": "parking lots at the hougang park",
+    "label": "entailment"
+  },
+  {
+    "image": "00237.png",
+    "caption": [
+      "a street at night"
+    ],
+    "sentence": "a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00238.png",
+    "caption": [
+      "a bus is driving down a street next to a building"
+    ],
+    "sentence": "a bus is driving down a street next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00239.png",
+    "caption": [
+      "a street with cars parked on it and buildings in the background"
+    ],
+    "sentence": "a street with cars parked on it and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00240.png",
+    "caption": [
+      "a white bus is driving down the street"
+    ],
+    "sentence": "a white bus is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00241.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00242.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00243.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00244.png",
+    "caption": [
+      "a street with a yellow line on the road"
+    ],
+    "sentence": "a street with a yellow line on the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00245.png",
+    "caption": [
+      "a car is driving down a street at night"
+    ],
+    "sentence": "a car is driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00246.png",
+    "caption": [
+      "a group of people crossing the street at an intersection"
+    ],
+    "sentence": "a group of people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00247.png",
+    "caption": [
+      "a construction vehicle is parked on the side of the road"
+    ],
+    "sentence": "a construction vehicle is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00248.png",
+    "caption": [
+      "a street with a yellow line on the side"
+    ],
+    "sentence": "a street with a yellow line on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00249.png",
+    "caption": [
+      "a street with construction equipment and people walking on it"
+    ],
+    "sentence": "a street with construction equipment and people walking on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00250.png",
+    "caption": [
+      "a street at night with a car driving down the road"
+    ],
+    "sentence": "a street at night with a car driving down the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00251.png",
+    "caption": [
+      "a street with cars and buildings in the background"
+    ],
+    "sentence": "a street with cars and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00252.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00253.png",
+    "caption": [
+      "a street with cones and a car driving down it"
+    ],
+    "sentence": "a street with cones and a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00254.png",
+    "caption": [
+      "a street at night with a bus and a car"
+    ],
+    "sentence": "a street at night with a bus and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00255.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00256.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00257.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00258.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00259.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00260.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00261.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00262.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00263.png",
+    "caption": [
+      "a bus driving down a street next to a building"
+    ],
+    "sentence": "a bus driving down a street next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00264.png",
+    "caption": [
+      "a street with parked cars and trees"
+    ],
+    "sentence": "a street with parked cars and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00265.png",
+    "caption": [
+      "a street with cars parked on it"
+    ],
+    "sentence": "a street with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00266.png",
+    "caption": [
+      "a street at night"
+    ],
+    "sentence": "a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00267.png",
+    "caption": [
+      "a street with a bus and a truck on it"
+    ],
+    "sentence": "a street with a bus and a truck on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00268.png",
+    "caption": [
+      "a van driving down a street with traffic cones and a building in the background"
+    ],
+    "sentence": "a van driving down a street with traffic cones and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00269.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00270.png",
+    "caption": [
+      "a long empty road with trees and bushes on either side"
+    ],
+    "sentence": "a long empty road with trees and bushes on either side",
+    "label": "entailment"
+  },
+  {
+    "image": "00271.png",
+    "caption": [
+      "a blue car is driving down a street with a sign that says school home"
+    ],
+    "sentence": "a blue car is driving down a street with a sign that says school home",
+    "label": "entailment"
+  },
+  {
+    "image": "00272.png",
+    "caption": [
+      "people crossing the street at a crosswalk"
+    ],
+    "sentence": "people crossing the street at a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00273.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00274.png",
+    "caption": [
+      "a street with cars driving down it"
+    ],
+    "sentence": "a street with cars driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00275.png",
+    "caption": [
+      "a street view of cars parked on the side of the road"
+    ],
+    "sentence": "a street view of cars parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00276.png",
+    "caption": [
+      "a street with a white line on the side"
+    ],
+    "sentence": "a street with a white line on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00277.png",
+    "caption": [
+      "a street with a street light and a car driving on it"
+    ],
+    "sentence": "a street with a street light and a car driving on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00278.png",
+    "caption": [
+      "a street with cars parked on both sides of the street"
+    ],
+    "sentence": "a street with cars parked on both sides of the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00279.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00280.png",
+    "caption": [
+      "a bus is parked on the side of the road"
+    ],
+    "sentence": "a bus is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00281.png",
+    "caption": [
+      "a street with a few signs and a few cars"
+    ],
+    "sentence": "a street with a few signs and a few cars",
+    "label": "entailment"
+  },
+  {
+    "image": "00282.png",
+    "caption": [
+      "a street with a truck driving down it"
+    ],
+    "sentence": "a street with a truck driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00283.png",
+    "caption": [
+      "a street with cars and a yellow line"
+    ],
+    "sentence": "a street with cars and a yellow line",
+    "label": "entailment"
+  },
+  {
+    "image": "00284.png",
+    "caption": [
+      "a bus is driving down a street next to a building"
+    ],
+    "sentence": "a bus is driving down a street next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00285.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00286.png",
+    "caption": [
+      "a street view of a road with trees and buildings"
+    ],
+    "sentence": "a street view of a road with trees and buildings",
+    "label": "entailment"
+  },
+  {
+    "image": "00287.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00288.png",
+    "caption": [
+      "a street with cars parked on both sides of the street"
+    ],
+    "sentence": "a street with cars parked on both sides of the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00289.png",
+    "caption": [
+      "people are waiting at a bus stop"
+    ],
+    "sentence": "people are waiting at a bus stop",
+    "label": "entailment"
+  },
+  {
+    "image": "00290.png",
+    "caption": [
+      "a street with cars parked on both sides of the street"
+    ],
+    "sentence": "a street with cars parked on both sides of the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00291.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00292.png",
+    "caption": [
+      "a group of people walking on the street near a building"
+    ],
+    "sentence": "a group of people walking on the street near a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00293.png",
+    "caption": [
+      "a street at night with cars and street lights"
+    ],
+    "sentence": "a street at night with cars and street lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00294.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00295.png",
+    "caption": [
+      "a street with cars and a traffic light"
+    ],
+    "sentence": "a street with cars and a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00296.png",
+    "caption": [
+      "a street with parked cars and trees"
+    ],
+    "sentence": "a street with parked cars and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00297.png",
+    "caption": [
+      "a man standing in a parking lot with a motorcycle"
+    ],
+    "sentence": "a man standing in a parking lot with a motorcycle",
+    "label": "entailment"
+  },
+  {
+    "image": "00298.png",
+    "caption": [
+      "a bus is parked on the side of the road"
+    ],
+    "sentence": "a bus is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00299.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00300.png",
+    "caption": [
+      "a street with cars and buildings"
+    ],
+    "sentence": "a street with cars and buildings",
+    "label": "entailment"
+  },
+  {
+    "image": "00301.png",
+    "caption": [
+      "a parking lot with a few cars and motorcycles"
+    ],
+    "sentence": "a parking lot with a few cars and motorcycles",
+    "label": "entailment"
+  },
+  {
+    "image": "00302.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00303.png",
+    "caption": [
+      "a street with a white line on the side"
+    ],
+    "sentence": "a street with a white line on the side",
+    "label": "entailment"
+  },
+  {
+    "image": "00304.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00305.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00306.png",
+    "caption": [
+      "a parking lot with a motorcycle parked next to a building"
+    ],
+    "sentence": "a parking lot with a motorcycle parked next to a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00307.png",
+    "caption": [
+      "a street with cars and a building at night"
+    ],
+    "sentence": "a street with cars and a building at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00308.png",
+    "caption": [
+      "a street with cars and a bridge at night"
+    ],
+    "sentence": "a street with cars and a bridge at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00309.png",
+    "caption": [
+      "a street with a car driving down it at night"
+    ],
+    "sentence": "a street with a car driving down it at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00310.png",
+    "caption": [
+      "a busy street at night"
+    ],
+    "sentence": "a busy street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00311.png",
+    "caption": [
+      "white lines on the road"
+    ],
+    "sentence": "white lines on the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00312.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00313.png",
+    "caption": [
+      "a car is driving down a street with a traffic light"
+    ],
+    "sentence": "a car is driving down a street with a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00314.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00315.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00316.png",
+    "caption": [
+      "a street with a bike rider crossing the street"
+    ],
+    "sentence": "a street with a bike rider crossing the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00317.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00318.png",
+    "caption": [
+      "a man is crossing the street in front of a building"
+    ],
+    "sentence": "a man is crossing the street in front of a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00319.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00320.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00321.png",
+    "caption": [
+      "a person riding a motorcycle on a city street at night"
+    ],
+    "sentence": "a person riding a motorcycle on a city street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00322.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00323.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00324.png",
+    "caption": [
+      "a street with construction cones and a traffic light"
+    ],
+    "sentence": "a street with construction cones and a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00325.png",
+    "caption": [
+      "a car is stopped at a red light"
+    ],
+    "sentence": "a car is stopped at a red light",
+    "label": "entailment"
+  },
+  {
+    "image": "00326.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00327.png",
+    "caption": [
+      "a street with parked cars and trees"
+    ],
+    "sentence": "a street with parked cars and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00328.png",
+    "caption": [
+      "a street with parked cars and trees"
+    ],
+    "sentence": "a street with parked cars and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00329.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00330.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00331.png",
+    "caption": [
+      "a street with cars and buildings in the background"
+    ],
+    "sentence": "a street with cars and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00332.png",
+    "caption": [
+      "a street with a bike on it and a traffic cone"
+    ],
+    "sentence": "a street with a bike on it and a traffic cone",
+    "label": "entailment"
+  },
+  {
+    "image": "00333.png",
+    "caption": [
+      "a street with cones and a truck driving down it"
+    ],
+    "sentence": "a street with cones and a truck driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00334.png",
+    "caption": [
+      "a car is driving down the street at night"
+    ],
+    "sentence": "a car is driving down the street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00335.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00336.png",
+    "caption": [
+      "a street with parked cars and trees"
+    ],
+    "sentence": "a street with parked cars and trees",
+    "label": "entailment"
+  },
+  {
+    "image": "00337.png",
+    "caption": [
+      "a street with a bus and a car on it"
+    ],
+    "sentence": "a street with a bus and a car on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00338.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00339.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00340.png",
+    "caption": [
+      "a street at night"
+    ],
+    "sentence": "a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00341.png",
+    "caption": [
+      "a street at night with cars and lights"
+    ],
+    "sentence": "a street at night with cars and lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00342.png",
+    "caption": [
+      "a street with parked cars and trucks on it"
+    ],
+    "sentence": "a street with parked cars and trucks on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00343.png",
+    "caption": [
+      "a street with a few cars and a few signs"
+    ],
+    "sentence": "a street with a few cars and a few signs",
+    "label": "entailment"
+  },
+  {
+    "image": "00344.png",
+    "caption": [
+      "people crossing the street in front of a traffic light"
+    ],
+    "sentence": "people crossing the street in front of a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00345.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00346.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00347.png",
+    "caption": [
+      "a view of a road with cars parked on it"
+    ],
+    "sentence": "a view of a road with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00348.png",
+    "caption": [
+      "a street with cars and trees on both sides"
+    ],
+    "sentence": "a street with cars and trees on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00349.png",
+    "caption": [
+      "a view of a road with cars parked on both sides"
+    ],
+    "sentence": "a view of a road with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00350.png",
+    "caption": [
+      "a parking lot with a motorcycle parked next to a car"
+    ],
+    "sentence": "a parking lot with a motorcycle parked next to a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00351.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00352.png",
+    "caption": [
+      "a street with cars parked on both sides"
+    ],
+    "sentence": "a street with cars parked on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00353.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00354.png",
+    "caption": [
+      "a street with cars and a bridge at night"
+    ],
+    "sentence": "a street with cars and a bridge at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00355.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00356.png",
+    "caption": [
+      "a street at night with cars and a bridge"
+    ],
+    "sentence": "a street at night with cars and a bridge",
+    "label": "entailment"
+  },
+  {
+    "image": "00357.png",
+    "caption": [
+      "a red van is driving down the street"
+    ],
+    "sentence": "a red van is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00358.png",
+    "caption": [
+      "a woman crossing the street at night"
+    ],
+    "sentence": "a woman crossing the street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00359.png",
+    "caption": [
+      "a parking lot with motorcycles parked in it"
+    ],
+    "sentence": "a parking lot with motorcycles parked in it",
+    "label": "entailment"
+  },
+  {
+    "image": "00360.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00361.png",
+    "caption": [
+      "a street with cars and traffic lights"
+    ],
+    "sentence": "a street with cars and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00362.png",
+    "caption": [
+      "a street with a white arrow pointing to the right"
+    ],
+    "sentence": "a street with a white arrow pointing to the right",
+    "label": "entailment"
+  },
+  {
+    "image": "00363.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00364.png",
+    "caption": [
+      "a white van is driving down a street"
+    ],
+    "sentence": "a white van is driving down a street",
+    "label": "entailment"
+  },
+  {
+    "image": "00365.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00366.png",
+    "caption": [
+      "a white van is parked on the side of the road"
+    ],
+    "sentence": "a white van is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00367.png",
+    "caption": [
+      "a car is parked on the side of the road"
+    ],
+    "sentence": "a car is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00368.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00369.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00370.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00371.png",
+    "caption": [
+      "a street at night with a car driving down it"
+    ],
+    "sentence": "a street at night with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00372.png",
+    "caption": [
+      "a street with a bike lane and trees on both sides"
+    ],
+    "sentence": "a street with a bike lane and trees on both sides",
+    "label": "entailment"
+  },
+  {
+    "image": "00373.png",
+    "caption": [
+      "a white van is driving down the street"
+    ],
+    "sentence": "a white van is driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00374.png",
+    "caption": [
+      "a bus stop with people standing around it"
+    ],
+    "sentence": "a bus stop with people standing around it",
+    "label": "entailment"
+  },
+  {
+    "image": "00375.png",
+    "caption": [
+      "a street with a crosswalk and traffic lights"
+    ],
+    "sentence": "a street with a crosswalk and traffic lights",
+    "label": "entailment"
+  },
+  {
+    "image": "00376.png",
+    "caption": [
+      "a street at night with cars and buses"
+    ],
+    "sentence": "a street at night with cars and buses",
+    "label": "entailment"
+  },
+  {
+    "image": "00377.png",
+    "caption": [
+      "a truck and a van are driving down the street"
+    ],
+    "sentence": "a truck and a van are driving down the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00378.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00379.png",
+    "caption": [
+      "people crossing the street in front of a traffic light"
+    ],
+    "sentence": "people crossing the street in front of a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00380.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00381.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00382.png",
+    "caption": [
+      "a street with cars parked on both sides of the road"
+    ],
+    "sentence": "a street with cars parked on both sides of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00383.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00384.png",
+    "caption": [
+      "a group of people crossing the street at an intersection"
+    ],
+    "sentence": "a group of people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00385.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00386.png",
+    "caption": [
+      "a street with a white truck and a car"
+    ],
+    "sentence": "a street with a white truck and a car",
+    "label": "entailment"
+  },
+  {
+    "image": "00387.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00388.png",
+    "caption": [
+      "a street with a lot of cars and a building"
+    ],
+    "sentence": "a street with a lot of cars and a building",
+    "label": "entailment"
+  },
+  {
+    "image": "00389.png",
+    "caption": [
+      "a street with cars and a building in the background"
+    ],
+    "sentence": "a street with cars and a building in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00390.png",
+    "caption": [
+      "a street with a car driving down it"
+    ],
+    "sentence": "a street with a car driving down it",
+    "label": "entailment"
+  },
+  {
+    "image": "00391.png",
+    "caption": [
+      "a street with people crossing the street"
+    ],
+    "sentence": "a street with people crossing the street",
+    "label": "entailment"
+  },
+  {
+    "image": "00392.png",
+    "caption": [
+      "a street at night"
+    ],
+    "sentence": "a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00393.png",
+    "caption": [
+      "a street with cars parked on it and buildings in the background"
+    ],
+    "sentence": "a street with cars parked on it and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00394.png",
+    "caption": [
+      "a construction vehicle is parked on the side of the road"
+    ],
+    "sentence": "a construction vehicle is parked on the side of the road",
+    "label": "entailment"
+  },
+  {
+    "image": "00395.png",
+    "caption": [
+      "people crossing the street at an intersection"
+    ],
+    "sentence": "people crossing the street at an intersection",
+    "label": "entailment"
+  },
+  {
+    "image": "00396.png",
+    "caption": [
+      "a street with cars parked on it"
+    ],
+    "sentence": "a street with cars parked on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00397.png",
+    "caption": [
+      "a street at night with cars and trucks"
+    ],
+    "sentence": "a street at night with cars and trucks",
+    "label": "entailment"
+  },
+  {
+    "image": "00398.png",
+    "caption": [
+      "a street with traffic lights and a crosswalk"
+    ],
+    "sentence": "a street with traffic lights and a crosswalk",
+    "label": "entailment"
+  },
+  {
+    "image": "00399.png",
+    "caption": [
+      "a street with cars and buildings in the background"
+    ],
+    "sentence": "a street with cars and buildings in the background",
+    "label": "entailment"
+  },
+  {
+    "image": "00400.png",
+    "caption": [
+      "a bus is stopped at a traffic light"
+    ],
+    "sentence": "a bus is stopped at a traffic light",
+    "label": "entailment"
+  },
+  {
+    "image": "00401.png",
+    "caption": [
+      "a car driving down a street at night"
+    ],
+    "sentence": "a car driving down a street at night",
+    "label": "entailment"
+  },
+  {
+    "image": "00402.png",
+    "caption": [
+      "a street with a bus and a truck on it"
+    ],
+    "sentence": "a street with a bus and a truck on it",
+    "label": "entailment"
+  },
+  {
+    "image": "00403.png",
+    "caption": [
+      "a street with parked cars and a building in the background"
+    ],
+    "sentence": "a street with parked cars and a building in the background",
+    "label": "entailment"
+  }
+]
